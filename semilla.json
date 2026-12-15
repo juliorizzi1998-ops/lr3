@@ -1,0 +1,510 @@
+{
+ "equipo": {
+  "e01": {
+   "area": "Dirección artística y composición",
+   "estado": "En el equipo",
+   "fecha": "",
+   "quien": "Leo Rizzi"
+  },
+  "e02": {
+   "area": "Producción",
+   "estado": "En conversación",
+   "fecha": "2027-01-08",
+   "quien": "Leo Rizzi; coproducción por concretar (Go&Jo)"
+  },
+  "e03": {
+   "area": "Banda",
+   "estado": "Por confirmar",
+   "fecha": "2027-01-25",
+   "quien": "Banda de Leo"
+  },
+  "e04": {
+   "area": "Técnico de grabación en casa",
+   "estado": "En conversación",
+   "fecha": "2027-01-25",
+   "quien": "Go&Jo"
+  },
+  "e05": {
+   "area": "Mezcla y máster",
+   "estado": "En conversación",
+   "fecha": "2027-01-15",
+   "quien": "Go&Jo (Rubén Montes)"
+  },
+  "e06": {
+   "area": "Vídeo y clips",
+   "estado": "Por buscar",
+   "fecha": "2027-01-25",
+   "quien": ""
+  },
+  "e07": {
+   "area": "Dirección creativa y redes",
+   "estado": "Por buscar",
+   "fecha": "2027-01-25",
+   "quien": ""
+  },
+  "e08": {
+   "area": "Portada y diseño",
+   "estado": "Por buscar",
+   "fecha": "2027-01-29",
+   "quien": ""
+  },
+  "e09": {
+   "area": "Prensa y promo",
+   "estado": "Por buscar",
+   "fecha": "2027-01-29",
+   "quien": ""
+  },
+  "e10": {
+   "area": "Discográfica",
+   "estado": "En el equipo",
+   "fecha": "",
+   "quien": "Warner Music"
+  },
+  "e11": {
+   "area": "Management",
+   "estado": "En el equipo",
+   "fecha": "",
+   "quien": "Meteor"
+  },
+  "e12": {
+   "area": "Logística",
+   "estado": "En el equipo",
+   "fecha": "",
+   "quien": "Marce"
+  },
+  "e13": {
+   "area": "Directo",
+   "estado": "En el equipo",
+   "fecha": "",
+   "quien": "Judith González (tour manager) y Álex Carretero (sonido)"
+  },
+  "e14": {
+   "area": "Vídeo de la semana de grabación",
+   "estado": "Por buscar",
+   "fecha": "2027-01-25",
+   "quien": ""
+  },
+  "e15": {
+   "area": "Fotografía",
+   "estado": "Por buscar",
+   "fecha": "2027-01-25",
+   "quien": ""
+  }
+ },
+ "canciones": {
+  "s01": {
+   "estado": "Maqueta",
+   "nota": "",
+   "orden": 1,
+   "single": false,
+   "titulo": "Bang Bang!"
+  },
+  "s02": {
+   "estado": "Maqueta",
+   "nota": "",
+   "orden": 2,
+   "single": false,
+   "titulo": "Todo Cambia"
+  },
+  "s03": {
+   "estado": "Maqueta",
+   "nota": "",
+   "orden": 3,
+   "single": false,
+   "titulo": "Si fuera..."
+  },
+  "s04": {
+   "estado": "Maqueta",
+   "nota": "",
+   "orden": 4,
+   "single": false,
+   "titulo": "Caballos bajo el sol"
+  },
+  "s05": {
+   "estado": "Maqueta",
+   "nota": "",
+   "orden": 5,
+   "single": false,
+   "titulo": "Oinria"
+  },
+  "s06": {
+   "estado": "Maqueta",
+   "nota": "",
+   "orden": 6,
+   "single": false,
+   "titulo": "Salvaje y lento"
+  },
+  "s07": {
+   "estado": "Maqueta",
+   "nota": "",
+   "orden": 7,
+   "single": false,
+   "titulo": "Caballo Blanco"
+  },
+  "s08": {
+   "estado": "Maqueta",
+   "nota": "",
+   "orden": 8,
+   "single": false,
+   "titulo": "Where were you?"
+  },
+  "s09": {
+   "estado": "Maqueta",
+   "nota": "",
+   "orden": 9,
+   "single": false,
+   "titulo": "Give it up"
+  },
+  "s10": {
+   "estado": "Maqueta",
+   "nota": "",
+   "orden": 10,
+   "single": false,
+   "titulo": "Malas Tendencias"
+  },
+  "s11": {
+   "estado": "Maqueta",
+   "nota": "",
+   "orden": 11,
+   "single": false,
+   "titulo": "La secuencia"
+  }
+ },
+ "planes": {
+  "p1": {
+   "estado": "Por hacer",
+   "nota": "Aproximadamente la mitad de los oyentes mensuales de Leo está aquí, con triple disco de platino. Leo pasará un par de meses en Ciudad de México para la promo del Metropólitan y de lo siguiente.",
+   "orden": 1,
+   "quien": "",
+   "titulo": "México",
+   "transversal": false
+  },
+  "p2": {
+   "estado": "Por hacer",
+   "nota": "Sold out en Bogotá, Chile y Argentina en la gira de 2024.",
+   "orden": 2,
+   "quien": "",
+   "titulo": "Latam",
+   "transversal": false
+  },
+  "p3": {
+   "estado": "Por hacer",
+   "nota": "Sold out en Madrid en octubre de 2026 con «La Belleza de las flores».",
+   "orden": 3,
+   "quien": "",
+   "titulo": "España",
+   "transversal": false
+  },
+  "p4": {
+   "estado": "Por hacer",
+   "nota": "",
+   "orden": 4,
+   "quien": "",
+   "titulo": "EEUU",
+   "transversal": false
+  },
+  "p5": {
+   "estado": "Por hacer",
+   "nota": "",
+   "orden": 5,
+   "quien": "",
+   "titulo": "Europa",
+   "transversal": false
+  },
+  "p9": {
+   "estado": "Por hacer",
+   "nota": "Un mismo relato para todos los territorios. Lo llevará la persona de dirección creativa que estamos buscando.",
+   "orden": 9,
+   "quien": "",
+   "titulo": "Redes de Leo",
+   "transversal": true
+  }
+ },
+ "tareas": {
+  "t07": {
+   "area": "Disco",
+   "estado": "Pendiente",
+   "fecha": "2027-01-08",
+   "hito": true,
+   "nota": "Tiene que estar antes de entrar a grabar",
+   "quien": "Leo",
+   "titulo": "Elegir las canciones a grabar y cuál es el single"
+  },
+  "t09": {
+   "area": "Disco",
+   "estado": "Pendiente",
+   "fecha": "2027-01-31",
+   "hito": true,
+   "nota": "Semana por confirmar. El primer single se graba lo primero",
+   "quien": "Leo",
+   "titulo": "Semana de grabación en casa con la banda"
+  },
+  "t10": {
+   "area": "Disco",
+   "estado": "Pendiente",
+   "fecha": "2027-02-10",
+   "hito": false,
+   "nota": "En conversación",
+   "quien": "Go&Jo",
+   "titulo": "Mezcla y máster del single"
+  },
+  "t11": {
+   "area": "Clips en México",
+   "estado": "Pendiente",
+   "fecha": "2027-01-08",
+   "hito": false,
+   "nota": "Propuesta: del 8 al 14 de febrero",
+   "quien": "Leo y Meteor",
+   "titulo": "Fijar las fechas exactas del viaje en febrero"
+  },
+  "t12": {
+   "area": "Clips en México",
+   "estado": "Pendiente",
+   "fecha": "2027-01-15",
+   "hito": false,
+   "nota": "Historia, lugares y personajes, cuando esté elegido el single",
+   "quien": "Leo",
+   "titulo": "Definir el concepto del visual del single"
+  },
+  "t13": {
+   "area": "Clips en México",
+   "estado": "Pendiente",
+   "fecha": "2027-01-15",
+   "hito": false,
+   "nota": "",
+   "quien": "Meteor",
+   "titulo": "Cerrar presupuesto y quién paga viaje y producción"
+  },
+  "t14": {
+   "area": "Clips en México",
+   "estado": "Pendiente",
+   "fecha": "2027-01-25",
+   "hito": false,
+   "nota": "Que cuadren con lo que queremos plantear",
+   "quien": "Por asignar",
+   "titulo": "Scoutear directores de vídeo en México"
+  },
+  "t15": {
+   "area": "Clips en México",
+   "estado": "Pendiente",
+   "fecha": "2027-01-22",
+   "hito": false,
+   "nota": "Cuando estén las fechas y el presupuesto",
+   "quien": "Marce",
+   "titulo": "Reservar vuelos y alojamiento"
+  },
+  "t16": {
+   "area": "Clips en México",
+   "estado": "Pendiente",
+   "fecha": "2027-02-05",
+   "hito": false,
+   "nota": "",
+   "quien": "Por asignar",
+   "titulo": "Cerrar plan de rodaje"
+  },
+  "t17": {
+   "area": "Clips en México",
+   "estado": "Pendiente",
+   "fecha": "2027-02-14",
+   "hito": true,
+   "nota": "Paisajes desérticos y exóticos. En el mismo viaje, prensa y promo",
+   "quien": "Leo",
+   "titulo": "Grabar los clips en México"
+  },
+  "t18": {
+   "area": "Clips en México",
+   "estado": "Pendiente",
+   "fecha": "2027-02-26",
+   "hito": false,
+   "nota": "Unas dos semanas antes de que salga el single",
+   "quien": "Por asignar",
+   "titulo": "Montaje final del primer clip"
+  },
+  "t19": {
+   "area": "Comunicación",
+   "estado": "Pendiente",
+   "fecha": "2027-01-29",
+   "hito": false,
+   "nota": "Single y disco. El Metropólitan no se cuenta hasta el 14 de marzo",
+   "quien": "Por asignar",
+   "titulo": "Agenda de prensa, radio y entrevistas durante el viaje"
+  },
+  "t20": {
+   "area": "Lanzamiento",
+   "estado": "Pendiente",
+   "fecha": "2027-02-12",
+   "hito": true,
+   "nota": "Unas 4 semanas antes de salir. Confirmar qué plazo piden",
+   "quien": "Leo",
+   "titulo": "Entregar single y portada a la discográfica"
+  },
+  "t21": {
+   "area": "Comunicación",
+   "estado": "Pendiente",
+   "fecha": "2027-02-05",
+   "hito": false,
+   "nota": "Antes del viaje, para saber qué grabar allí",
+   "quien": "Por asignar",
+   "titulo": "Plan de contenido en redes para el primer single"
+  },
+  "t22": {
+   "area": "Lanzamiento",
+   "estado": "Pendiente",
+   "fecha": "2027-02-26",
+   "hito": false,
+   "nota": "Plan tentativo: singles en marzo, mayo, junio y septiembre",
+   "quien": "Leo y Meteor",
+   "titulo": "Confirmar las fechas de los singles y del álbum"
+  },
+  "t23": {
+   "area": "Lanzamiento",
+   "estado": "Pendiente",
+   "fecha": "2027-03-14",
+   "hito": true,
+   "nota": "Fecha aproximada. Ese día anunciamos el Metropólitan en el Vive Latino",
+   "quien": "Leo",
+   "titulo": "Sacar el primer single"
+  },
+  "t24": {
+   "area": "Lanzamiento",
+   "estado": "Hecho",
+   "fecha": "",
+   "hito": false,
+   "nota": "Plan tentativo: septiembre, con el cuarto single",
+   "quien": "Leo y Meteor",
+   "titulo": "Decidir cuándo sale el disco"
+  },
+  "t25": {
+   "area": "Comunicación",
+   "estado": "Pendiente",
+   "fecha": "2027-01-25",
+   "hito": false,
+   "nota": "Para la comunicación de redes y demás",
+   "quien": "Por asignar",
+   "titulo": "Scoutear directorx creativx"
+  },
+  "t26": {
+   "area": "Identidad",
+   "estado": "Pendiente",
+   "fecha": "",
+   "hito": false,
+   "nota": "",
+   "quien": "Leo",
+   "titulo": "De qué habla el disco: tema o historia que une las canciones"
+  },
+  "t27": {
+   "area": "Identidad",
+   "estado": "Pendiente",
+   "fecha": "",
+   "hito": false,
+   "nota": "LR3 es el nombre de trabajo",
+   "quien": "Leo",
+   "titulo": "Título definitivo"
+  },
+  "t28": {
+   "area": "Identidad",
+   "estado": "Pendiente",
+   "fecha": "",
+   "hito": false,
+   "nota": "",
+   "quien": "Por asignar",
+   "titulo": "Paleta de color, texturas, fotografía y vestuario"
+  },
+  "t29": {
+   "area": "Identidad",
+   "estado": "Pendiente",
+   "fecha": "",
+   "hito": false,
+   "nota": "",
+   "quien": "Por asignar",
+   "titulo": "Portada del disco y de los singles"
+  },
+  "t30": {
+   "area": "Identidad",
+   "estado": "Pendiente",
+   "fecha": "",
+   "hito": false,
+   "nota": "",
+   "quien": "Por asignar",
+   "titulo": "Logo y tipografía de esta etapa"
+  },
+  "t31": {
+   "area": "Disco",
+   "estado": "Hecho",
+   "fecha": "",
+   "hito": false,
+   "nota": "Están en el viaje, en la escena de referencias",
+   "quien": "Leo",
+   "titulo": "Una o dos canciones de cada referencia de sonido"
+  },
+  "t34": {
+   "area": "Disco",
+   "estado": "Pendiente",
+   "fecha": "2026-12-31",
+   "hito": true,
+   "nota": "",
+   "quien": "Leo",
+   "titulo": "Terminar de grabar las maquetas y preseleccionar"
+  },
+  "t35": {
+   "area": "Disco",
+   "estado": "Hecho",
+   "fecha": "2027-01-25",
+   "hito": false,
+   "nota": "También la composición de algún tema extra",
+   "quien": "Por asignar",
+   "titulo": "Cerrar el equipo de vídeo que documente la semana de grabación"
+  },
+  "t36": {
+   "area": "Lanzamiento",
+   "estado": "Pendiente",
+   "fecha": "2027-05-28",
+   "hito": true,
+   "nota": "Plan tentativo: mayo, día por cerrar",
+   "quien": "Leo",
+   "titulo": "Sacar el segundo single"
+  },
+  "t37": {
+   "area": "Lanzamiento",
+   "estado": "Pendiente",
+   "fecha": "2027-06-25",
+   "hito": true,
+   "nota": "Plan tentativo: finales de junio, día por cerrar",
+   "quien": "Leo",
+   "titulo": "Sacar el tercer single"
+  },
+  "t38": {
+   "area": "Lanzamiento",
+   "estado": "Pendiente",
+   "fecha": "2027-09-24",
+   "hito": true,
+   "nota": "Plan tentativo: septiembre, día por cerrar",
+   "quien": "Leo",
+   "titulo": "Sacar el cuarto single y el álbum"
+  },
+  "t39": {
+   "area": "Disco",
+   "estado": "En marcha",
+   "fecha": "2027-01-25",
+   "hito": false,
+   "nota": "Checkear disponibilidad y salarios de ingenieros y músicos, dietas, etc.",
+   "quien": "Por asignar",
+   "titulo": "Organizar la semana de preproducción y grabación del disco"
+  },
+  "t40": {
+   "area": "Identidad",
+   "estado": "Pendiente",
+   "fecha": "2027-01-25",
+   "hito": false,
+   "nota": "Con el look and feel que buscamos",
+   "quien": "Por asignar",
+   "titulo": "Scoutear fotógrafo"
+  }
+ },
+ "enlaces": {
+  "maquetas": {
+   "titulo": "Maquetas en Drive",
+   "url": ""
+  }
+ }
+}

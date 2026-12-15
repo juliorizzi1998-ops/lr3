@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LR3</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap">
+<style>
+:root{color-scheme:light dark;--plum:#15100d;--cream:#f0e9de;--sun:#f0e9de;
+--bg:light-dark(#efedea,#15110f);--ink:light-dark(#1b1512,#ece5da);--soft:light-dark(#655a52,#a99d90);--line:light-dark(#1b151229,#ece5da26);--field:light-dark(#fff,#241d19);--hot:light-dark(#a92f14,#f08a68)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Instrument Sans","Arial Narrow",sans-serif;font-stretch:80%;font-weight:600;letter-spacing:-.018em;line-height:1.02;margin:0;text-wrap:balance}p{margin:0}
+button,select,input,textarea{font:inherit;color:inherit}button{cursor:pointer;min-height:44px;border:0;background:none;padding:0}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}[hidden]{display:none!important}
+.btn{border-radius:4px;padding:10px 20px;font-weight:600;background:light-dark(#15100d,#f0e9de);color:light-dark(#f0e9de,#15100d)}
+html{scroll-padding-top:150px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style></head><body class="__ROL__">
+
+<style>
+#viaje{position:relative;height:100%;min-height:520px;overflow:hidden;background:#0d0a08;color:#f4eee4;color-scheme:dark}
+.bg{position:absolute;inset:0;background:#0d0a08 center/cover;opacity:0;will-change:opacity}.bg::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,#0b0806e0,#0b080699 34%,#0b080626 68%,#0b080659)}
+.foto{background-position:50% 100%}.foto::after{background:linear-gradient(to top,#0b0806f2,#0b0806c9 30%,#0b08061a 62%,#0b080640)}
+.der::after{background:linear-gradient(to left,#0b0806e6 8%,#0b0806b3 38%,#0b080600 66%),linear-gradient(to top,#0b0806b3,#0b080600 40%)}
+@media(min-width:761px){.right>*{margin-left:54%}}
+@media(max-width:760px){.foto{background-size:auto 70%;background-position:var(--x) 0;background-repeat:no-repeat}.foto::after{background:linear-gradient(to top,#0d0a08 30%,#0d0a08d9 42%,#0d0a081a 62%,#0d0a0826)}}
+.track{position:absolute;inset:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}.track::-webkit-scrollbar{display:none}
+.scene{flex:0 0 100%;height:100%;scroll-snap-align:start;scroll-snap-stop:always;padding:76px max(6vw,20px) 104px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.scene h1{font-size:clamp(120px,25vw,330px);line-height:.78;letter-spacing:-.05em;margin-left:-.04em;font-weight:500}.scene h2{font-size:clamp(36px,6.2vw,84px);line-height:.98;max-width:13em;font-weight:500}
+.scene p{font-size:clamp(17px,1.7vw,21px);line-height:1.45;margin-top:20px;max-width:35em;text-shadow:0 1px 12px #0009}.scene .btn{margin-top:26px;background:#f4eee4;color:#15100d;align-self:flex-start}
+.ctl{position:absolute;left:0;right:0;bottom:0;display:flex;gap:20px;align-items:center;padding:14px max(6vw,20px) 22px}.ctl .ar{width:48px;height:48px;flex:none;border:1px solid #f4eee480;border-radius:50%;display:grid;place-items:center}.ctl .ar:hover{background:#f4eee4;color:#15100d}.ctl .ar[disabled]{opacity:.25;pointer-events:none}
+.dots{display:flex;flex:1;gap:6px}.dots button{flex:1;display:grid;align-items:center}.dots i{height:2px;background:#f4eee4;opacity:.3}.dots [aria-current=true] i{opacity:1}
+.top{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:14px max(6vw,20px);font-weight:600}.top button{border-bottom:1px solid #f4eee499;min-height:44px}
+@media(max-width:760px) and (max-height:700px){.scene .songs{font-size:16px;margin-top:12px}.songs li{padding:4px 0}#tdrive{margin-top:8px}}
+@media(max-height:640px){.scene h2{font-size:clamp(30px,5vw,48px)}.scene h1{font-size:150px}}
+</style>
+<section id="viaje" aria-label="El viaje">
+ <div aria-hidden="true"><div class="bg" data-src="img/alba.jpg"></div><div class="bg" data-src="img/campo.jpg"></div><div class="bg foto" style="--x:42%" data-src="img/estudio.jpg"></div><div class="bg" data-src="img/vinilo.jpg"></div><div class="bg" data-src="img/ocaso.jpg"></div><div class="bg foto der" style="--x:20%" data-src="img/coche.jpg"></div><div class="bg" data-src="img/noche.jpg"></div><div class="bg" data-src="img/teatro.jpg"></div></div>
+ <div class="track" id="track" tabindex="0" aria-label="Escenas, avanza con las flechas">
+  <section class="scene s0"><h1>LR3</h1><p style="font-size:clamp(20px,2.4vw,30px)">Un viaje por el siguiente proyecto.</p><button class="btn" id="enter">Empezar</button></section>
+  <section class="scene"><h2>Un momento de expansión</h2><p>Son canciones grabadas prácticamente live, con la potencia de una banda en directo y el control de la producción moderna. Un paso adelante respecto a todo lo anterior, sin perder de vista el quid de la cuestión: composiciones sólidas que se puedan corear.</p></section>
+  <section class="scene"><h2>Lo grabamos en mi casa, con la banda</h2><p>Será en enero. La forma de hacerlo es parte de la narrativa del disco: el proceso toma aún más protagonismo, y quiero que se note.</p><p>Contaré con un ingeniero de sonido y con un equipo de vídeo que documente la semana de grabación y la composición de algún tema extra.</p></section>
+  <section class="scene"><h2 class="h3v">Folk, country y rock psicodélico</h2><div class="refs"><div class="names" id="recs"></div><div class="rec" id="rec" aria-live="polite"></div></div></section>
+  <section class="scene"><h2>Maquetas actuales</h2><p>Elegiremos 10 antes de entrar a grabar, y cuatro serán singles.</p><ul class="songs" id="tsongs"><li style="font-size:17px">Cargando la lista…</li></ul><p id="tdrive" style="font-size:17px">Enlace a Drive, pendiente de añadir.</p></section>
+  <section class="scene right"><h2>Los clips contarán una historia</h2><p>Más cerca de un cortometraje que de un videoclip, con The Lumineers como referencia. La idea es irme a México en febrero a grabarlos, aprovechando paisajes desérticos y exóticos.</p><!--eq--><p><b>Nos falta la persona de vídeo y cerrar las ideas.</b></p><!--/eq--></section>
+  <section class="scene"><h2>El camino hasta el álbum</h2><p class="tent">Plan tentativo: las fechas pueden moverse.</p><ol class="posts"><li><b>Diciembre</b>Terminar de grabar maquetas y preseleccionar</li><li><b>Enero</b>Grabar en casa con la banda y el ingeniero de sonido (Go&amp;Jo)</li><li><b>Febrero</b>Entregar el single y rodar los clips en México</li><li><b>14 de marzo</b>Fecha aproximada. Sale el primer single y anunciamos el Metropólitan en el Vive Latino</li><li><b>Mayo</b>Segundo single</li><li><b>Finales de junio</b>Tercer single</li><li><b>Septiembre</b>Cuarto single y álbum</li></ol></section>
+  <section class="scene"><h2>Todo esto lleva al disco y al Metropólitan</h2><p>El álbum sale en septiembre. El 11 de diciembre lo presentamos en el Teatro Metropólitan de Ciudad de México, junto con el cierre de «La Belleza de las flores».</p><button class="btn" id="end"><!--eq-->Ir al tablero<!--/eq--><!--di-->Ver el plan<!--/di--></button></section>
+ </div>
+ <div class="top"><span>Leo Rizzi</span><button id="skip"><!--eq-->Ir al tablero<!--/eq--><!--di-->Ver el plan<!--/di--></button></div>
+ <div class="ctl"><button class="ar" id="prev" aria-label="Escena anterior"><svg width="20" height="20" viewBox="0 0 22 22"><path d="M14 3L6 11l8 8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button><div class="dots" id="dots"></div><button class="ar" id="next" aria-label="Escena siguiente"><svg width="20" height="20" viewBox="0 0 22 22"><path d="M8 3l8 8-8 8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button></div>
+</section>
+<style>
+.h3v{font-size:clamp(30px,4.4vw,58px)!important}.refs{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:24px 6vw;margin-top:26px;align-items:end}
+.names{display:grid}.names button{text-align:left;font-size:clamp(19px,2vw,26px);font-stretch:85%;font-weight:500;line-height:1.1;opacity:.74;border-top:1px solid #f4eee433;min-height:44px}.names button:hover,.names [aria-pressed=true]{opacity:1}.names [aria-pressed=true]{font-weight:700;border-color:#f4eee4}
+.scene .rec p{margin:0 0 12px;font-size:clamp(16px,1.5vw,19px)}.rec iframe{display:block;width:100%;height:80px;border:0;border-radius:12px;margin-top:10px;background:#0b080666;color-scheme:normal}.rec a{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:center;color:inherit;text-decoration:none;border-top:1px solid #f4eee44d;padding:10px 0;min-height:60px}.rec a:hover{background:#f4eee41c}.rec a>i{width:44px;height:44px;border-radius:50%;background:#f4eee4;display:grid;place-items:center}.rec a b{display:block;font-weight:600;line-height:1.25}.rec a small{font-size:14px;opacity:.75}
+.songs{list-style:none;margin:26px 0 0;padding:0;columns:3;column-gap:40px;max-width:1080px;font-size:clamp(20px,2.3vw,31px);font-stretch:82%;font-weight:500;line-height:1.15}.songs li{padding:9px 0;border-top:1px solid #f4eee440;break-inside:avoid}
+.scene .tent{margin-top:14px}.posts{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:18px;line-height:1.35;font-size:15px}@media(max-width:1050px){.posts{grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 18px}}.posts li{border-top:1px solid #f4eee4;padding-top:14px}.posts b{display:block;font-size:22px;font-stretch:82%;font-weight:600;line-height:1.1;margin-bottom:8px}
+@media(max-width:760px){.refs{grid-template-columns:1fr;gap:14px;margin-top:14px}.names{display:flex;flex-wrap:wrap;gap:0 16px}.names button{border:0;font-size:19px;min-height:38px}.names [aria-pressed=true]{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}.rec{min-height:300px}.rec a{padding:6px 0}.songs{columns:2;column-gap:20px;font-size:18px}.songs li{padding:7px 0}.posts{grid-template-columns:1fr 1fr;gap:12px 18px;margin-top:18px;font-size:14px;line-height:1.3}.posts li{padding-top:8px}.posts b{font-size:19px;margin-bottom:3px}}
+</style>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--plum);color:var(--cream)}
+.row{display:flex;align-items:center;gap:6px 18px;padding:6px max(4vw,16px)}.row nav{display:flex;gap:4px;overflow-x:auto;flex:1;scrollbar-width:none}.row a{flex:none;color:inherit;text-decoration:none;font-weight:500;padding:10px 12px;border-radius:4px}.row a:hover{background:#ffffff1c}
+.row .big{font-size:24px}#back{flex:none;font-weight:600;border:1px solid #f0e9de80;border-radius:4px;padding:8px 16px}
+#idea{width:100%;display:flex;gap:16px;align-items:center;justify-content:space-between;text-align:left;background:#2b221c;color:#f0e9de;padding:8px max(4vw,16px);font-weight:500;line-height:1.3}#idea u{flex:none}
+.band{padding:clamp(32px,5vw,64px) max(4vw,16px)}.in{max-width:1180px;margin:auto}.band h2{font-size:clamp(32px,4.6vw,50px)}
+.now,#ruta,footer{color:#f4eee4;background:#15100d center/cover}.now{background-image:linear-gradient(#0b0806a6,#0b080673),url(img/ocaso.jpg);background-position:center 35%}.now .in{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:28px 48px;align-items:end;position:relative}
+.now ol{list-style:none;margin:20px 0 0;padding:0}.now li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:14px;padding:12px 0;border-top:1px solid #f4eee466}.now li .big{font-size:22px}.now li b{display:block;font-size:18px;line-height:1.25}
+.cnt{display:grid;gap:26px}.cnt .big{display:block;font-size:clamp(38px,4.8vw,62px);font-weight:500;margin-bottom:8px}.cnt>div{border-top:1px solid #f4eee4;padding-top:14px}
+.msg{padding:14px 18px;border-radius:4px;background:var(--field);margin-top:18px}
+@media(max-width:700px){.row{flex-wrap:wrap}.row nav{order:3;flex:0 0 100%}.row .big{flex:1}.now .in{grid-template-columns:1fr}.now li{grid-template-columns:84px minmax(0,1fr)}#idea{font-size:14px}#idea span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}}
+</style>
+<main id="tablero" hidden>
+ <header class="bar"><div class="row"><span class="big">LR3</span><nav aria-label="Secciones"><!--eq--><a href="#pendientes">Pendientes</a><!--/eq--><a href="#comunicacion">Comunicación</a><a href="#ruta">Ruta</a><a href="#canciones">Canciones</a><!--eq--><a href="#equipo">Equipo</a><!--/eq--></nav><button id="back">Volver al viaje</button></div>
+ <button id="idea"><span>Folk, country y rock psicodélico, grabado prácticamente live en casa. El álbum sale en septiembre de 2027.</span><u>Ver concepto</u></button></header>
+ <section class="band now"><div class="in"><div><!--di--><h2>El plan de LR3</h2><p style="margin-top:16px;max-width:34em;font-size:18px">Cuatro singles y un álbum grabado prácticamente live en casa, con un plan de comunicación para cada territorio.</p><!--/di--><!--eq--><h2>Esto es lo que toca ahora</h2><ol id="nowl"><li style="display:block">Cargando los pendientes…</li></ol><!--/eq--></div><div class="cnt"><div><span class="big">Septiembre</span>Sale el álbum, tras tres singles. Plan tentativo</div><div><span class="big">11 de diciembre</span>Presentación en el Teatro Metropólitan, Ciudad de México</div></div></div></section>
+ <div class="in" style="padding-inline:max(4vw,16px)"><p class="msg" id="msg" role="status" hidden></p></div>
+
+<style>
+.head{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:end;justify-content:space-between}.filt{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 6px}.filt>*{flex:1 1 170px;max-width:260px}
+select,input,textarea{width:100%;min-height:44px;font-size:16px;background:var(--field);border:1.5px solid var(--line);border-radius:4px;padding:8px 12px}
+.filt label.ck,.ck{display:flex;align-items:center;gap:10px;font-weight:600}.ck input{width:22px;min-height:22px;height:22px;accent-color:#a92f14}
+.mon{font-size:26px;margin:30px 0 6px}.it{display:grid;grid-template-columns:64px minmax(0,1fr) 150px 48px;gap:6px 18px;align-items:center;padding:12px 0;border-top:1.5px solid var(--line)}
+.it time{font-size:21px;font-weight:600;line-height:1}.it time small{display:block;font:500 13px "Instrument Sans",sans-serif;color:var(--soft);margin-top:3px}.it b{font-size:17px;font-weight:600;line-height:1.3;display:block}.it span{color:var(--soft);font-size:15px}.late time{color:var(--hot)}.ok b{text-decoration:line-through;opacity:.6}
+.it select,.pill{font-weight:600;font-size:15px}.e1{background:light-dark(#ead9b4,#5d4a22)}.e2{background:light-dark(#ecc3b4,#6b3121)}.e3{background:light-dark(#cbd6bf,#3c4a31)}.e0{background:var(--field)}
+.ed{width:44px;height:44px;border-radius:50%;display:grid;place-items:center}.ed:hover{background:var(--field)}.ed svg{width:20px}.ro .ed,.ro .add{display:none!important}
+@media(max-width:700px){.it{grid-template-columns:54px minmax(0,1fr) 44px}.it select{grid-column:2;grid-row:2;max-width:170px}.it .ed{grid-column:3;grid-row:1}.filt>*{flex-basis:140px;max-width:none}}
+</style>
+ <!--eq--><section class="band" id="pendientes"><div class="in"><div class="head"><div><h2>Pendientes</h2><p id="sum" style="margin-top:8px"></p></div><button class="btn add" data-k="tareas" style="background:#a92f14;color:#fff">Añadir pendiente</button></div>
+ <div class="filt"><select id="fa" aria-label="Filtrar por área"></select><select id="fq" aria-label="Filtrar por persona"></select><input id="fs" type="search" placeholder="Buscar" aria-label="Buscar pendientes"><label class="ck"><input type="checkbox" id="fh"> Ver hechos</label></div><div id="tl"></div></div></section><!--/eq-->
+
+<style>
+.disco #pl .pill,.disco .ed{display:none!important}#comunicacion{background:light-dark(#e3dfd9,#1d1714)}.pl{margin-top:26px;counter-reset:p}.pl .p{display:grid;grid-template-columns:52px minmax(0,.75fr) minmax(0,1.5fr) 120px 48px;gap:6px 22px;align-items:center;border-top:1.5px solid var(--line);padding:18px 0}.pl .p::before{counter-increment:p;content:counter(p);font-size:22px;font-weight:600;color:var(--soft)}.pl h3{font-size:clamp(28px,3.2vw,40px)}.pl p{color:var(--soft);line-height:1.45}.pl .pill,.tr .pill{display:inline-block;border-radius:4px;padding:8px 12px;font-weight:600;font-size:15px;color:var(--ink);justify-self:start}
+.tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) 120px 48px;gap:6px 22px;align-items:center;background:light-dark(#1b1512,#ece5da);color:light-dark(#f0e9de,#1b1512);border-radius:4px;padding:20px 22px}.tr h3{font-size:clamp(26px,2.8vw,36px)}.tr .pill{background:light-dark(#ece5da,#1b1512);color:light-dark(#1b1512,#ece5da)}.tr .ed:hover{background:#80706644}
+@media(max-width:760px){.pl .p{grid-template-columns:30px minmax(0,1fr) 44px}.pl .p>p,.pl .p>.pill{grid-column:2}.pl .p .ed{grid-column:3;grid-row:1}.tr{grid-template-columns:minmax(0,1fr) 44px}.tr>*{grid-column:1}.tr .ed{grid-column:2;grid-row:1}}
+</style>
+ <section class="band" id="comunicacion"><div class="in"><div class="head"><div><h2>Plan de comunicación</h2><p style="margin-top:10px;max-width:56ch">Un plan para cada territorio, por orden de prioridad, y uno para las redes de Leo que comunica de forma transversal. El foco: la salida del disco y el Metropólitan.</p></div><!--eq--><button class="btn add" data-k="planes">Añadir plan</button><!--/eq--></div><div id="pl"></div></div></section>
+
+<style>
+#ruta{background-image:linear-gradient(#0b080680,#0b0806b0),url(img/noche.jpg)}.way{list-style:none;margin:28px 0 0;padding:0 0 10px;display:flex;gap:0;overflow-x:auto}.way li{flex:1 0 106px;padding:22px 14px 0 0;border-top:1px solid #f4eee4;position:relative;line-height:1.35;font-size:15px}.way li::before{content:"";position:absolute;top:-6px;left:0;width:11px;height:11px;border-radius:50%;background:#15100d;border:1px solid #f4eee4}.way .dn::before,.way .ev::before{background:#f4eee4}.way .big{display:block;font-size:23px;margin-bottom:6px}
+</style>
+ <section class="band" id="ruta"><div class="in"><h2>La ruta del disco</h2><p style="margin-top:10px;max-width:60ch">Plan tentativo.<!--eq--> Para añadir uno, marca un pendiente como parada de la ruta.<!--/eq--></p><ol class="way" id="way" tabindex="0" aria-label="Paradas de la ruta" style="padding-top:16px"></ol></div></section>
+
+<style>
+.sg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:0 40px;margin-top:20px}.sg .s{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:2px 10px;align-items:center;border-top:1.5px solid var(--line);padding:14px 0}.sg h3{font-size:26px}.sg .sub{color:var(--soft);font-size:15px}.lv{display:flex;gap:5px;margin:8px 0 2px}.lv i{height:3px;flex:1;background:var(--line)}.lv i.on{background:var(--ink)}.tag{border:1px solid;border-radius:3px;padding:1px 7px;font:600 13px/1.5 "Instrument Sans",sans-serif;letter-spacing:0;vertical-align:middle}
+#equipo{background:light-dark(#e3dfd9,#1d1714)}.tm{margin-top:22px}.tm .it{grid-template-columns:minmax(0,1.1fr) minmax(0,1.2fr) 170px 48px}.it .pill{display:inline-block;border-radius:4px;padding:8px 12px;color:var(--ink)}
+footer{background-image:linear-gradient(#0b080699,#0b080699),url(img/alba.jpg)}
+@media(max-width:700px){.tm .it{grid-template-columns:minmax(0,1fr) 44px}.tm .it>*{grid-column:1}.tm .it .ed{grid-column:2;grid-row:1}}
+</style>
+ <section class="band" id="canciones"><div class="in"><div class="head"><div><h2>Canciones</h2><p style="margin-top:8px">Cada barra avanza de maqueta a máster. El disco tendrá 10.</p></div><div style="display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center"><a id="drive" target="_blank" rel="noopener" style="color:inherit;font-weight:600" hidden>Escuchar en Drive</a><!--eq--><button class="add" id="drb" data-k="enlaces" data-id="maquetas" style="font-weight:600;text-decoration:underline">Añadir enlace de Drive</button><!--/eq--><!--eq--><button class="btn add" data-k="canciones">Añadir canción</button><!--/eq--></div></div><div class="sg" id="sl"></div></div></section>
+ <!--eq--><section class="band" id="equipo"><div class="in"><div class="head"><h2>Equipo</h2><button class="btn add" data-k="equipo" >Añadir puesto</button></div><div class="tm" id="el"></div></div></section><!--/eq-->
+ <footer class="band"><div class="in head"><p class="big" style="font-size:28px;max-width:20em">Si algo no encaja con el concepto, volvemos al principio.</p><button class="btn" id="back2" style="background:#f0e9de;color:#15100d">Volver al viaje</button></div><div class="in" style="margin-top:26px;display:flex;gap:24px;align-items:center;flex-wrap:wrap"><form method="post" action="/salir"><button style="text-decoration:underline">Salir</button></form><!--eq--><a href="/api/copia" style="color:inherit">Descargar copia de los datos</a><!--/eq--></div></footer>
+</main>
+
+<style>
+dialog{border:0;border-radius:6px;padding:26px max(22px,3vw);width:min(94vw,720px);max-height:90%;background:var(--bg);color:var(--ink)}dialog::backdrop{background:#0b0806c4}dialog h2{font-size:32px;padding-right:50px}dialog h3{font-size:22px;margin:24px 0 6px}.x{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:50%;background:var(--field);font-size:24px}
+dl{margin:0}dt{font-weight:700;margin-top:12px}dd{margin:0}form label{display:block;font-weight:600;margin-top:14px}form label.ck{display:flex}form label>:is(input:not([type=checkbox]),select,textarea){margin-top:4px;font-weight:400}.act{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;justify-content:space-between}
+#toast{position:fixed;z-index:20;left:50%;bottom:18px;transform:translateX(-50%);background:var(--plum);color:var(--cream);border:1px solid #f0e9de66;border-radius:6px;padding:6px 20px;display:flex;gap:18px;align-items:center;width:max-content;max-width:92vw;min-height:48px}#toast button{color:var(--sun);font-weight:700;flex:none}
+</style>
+<dialog id="dc" aria-labelledby="dch"><button class="x" data-x aria-label="Cerrar">×</button><h2 id="dch">El concepto de LR3</h2>
+<p style="margin-top:14px">Este tercer disco se plantea como un momento de expansión donde el proceso toma aún más protagonismo. Son 10 canciones, ahora en maqueta, que la banda grabará en mi casa en enero de 2027.</p>
+<dl><dt>Expansión</dt><dd>Canciones grabadas prácticamente live, con la potencia de una banda en directo y el control de la producción moderna.</dd><dt>Proceso</dt><dd>La banda graba en casa, y esa forma de hacerlo forma parte de la narrativa del disco. Un equipo de vídeo documentará la semana de grabación.</dd><dt>Equilibrio</dt><dd>Personalidad y vanguardia, sin perder de vista las composiciones sólidas que se puedan corear.</dd></dl>
+<h3>Cómo suena</h3><p>Folk, country y rock psicodélico.</p><dl id="dr"></dl>
+<h3>Cómo se ve</h3><p>Videoclips con historia, cercanos al cortometraje, con The Lumineers como referencia y paisajes desérticos y exóticos de México. La paleta, la fotografía y la portada están por definir.</p>
+<h3>Hacia dónde va</h3><p>El álbum sale en septiembre de 2027, después de tres singles. El 11 de diciembre lo presentamos en el Teatro Metropólitan de Ciudad de México, junto con el cierre de «La Belleza de las flores».</p></dialog>
+<!--eq--><dialog id="de" aria-labelledby="deh"><button class="x" data-x aria-label="Cerrar">×</button><h2 id="deh"></h2><form id="ef"><div id="ff"></div><div class="act"><button type="button" id="del" style="color:var(--hot);font-weight:700">Eliminar</button><button class="btn" id="save" style="background:#a92f14;color:#fff">Guardar</button></div></form></dialog><!--/eq-->
+<div id="toast" role="status" hidden><span></span><button id="undo">Deshacer</button></div>
+
+<script>
+{const V={},L={};let fuente;
+const pide=async(m,p,d)=>{let r;try{r=await fetch('/api/doc/'+p,{method:m,headers:d?{'Content-Type':'application/json'}:{},body:d?JSON.stringify(d):undefined})}catch{throw{code:'unavailable'}}if(r.status===401){location.reload();throw{code:'revoked'}}if(r.status===403)throw{code:'invalid_argument'};if(!r.ok)throw{code:'unavailable'}};
+const da=g=>{if(L[g]&&V[g])L[g]({empty:false,metadata:{fromCache:false},docs:Object.entries(V[g]).map(([id,d])=>({id,data:()=>d}))})};
+const abre=()=>{fuente=new EventSource('/api/vivo');fuente.onmessage=e=>{const {g,v}=JSON.parse(e.data);V[g]=v;da(g)};fuente.onerror=()=>{if(fuente.readyState===2){fuente.close();setTimeout(async()=>{try{const r=await fetch('/',{method:'HEAD'});if(r.ok)abre();else throw 0}catch{setTimeout(abre,8000)}},3000)}}};
+const db={collection:g=>({onSnapshot:f=>{L[g]=f;if(!fuente)abre();da(g)}}),doc:p=>({set:d=>pide('PUT',p,d),delete:()=>pide('DELETE',p)})};
+window.claude={use:async n=>n==='db'?db:{can:async()=>'__ROL__'==='equipo'}}}
+</script>
+<script>
+{
+const nada=document.createElement('input'),$=s=>document.querySelector(s)||nada,$$=s=>[...document.querySelectorAll(s)],esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const store={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
+const calm=matchMedia('(prefers-reduced-motion:reduce)');
+const REFS=[
+['Teo Planell','Folk sobrio y cercano, con pocas pistas y un sonido analógico grabado en casa.',[['El Mundo Delante De Ti, con TRISTÁN!','Demian','2Pk8xhJde8ueiR6OymzIov'],['Me Vas A Matar','Demian','1vCsE1kvMsPLUk4WJ1ELaa']]],
+['TRISTÁN!','Sonido orgánico, con sintes analógicos, y el tratamiento del sonido en la grabación y en la mezcla.',[['Life Is A Movie','Tristán, Ahora Con Reloj','0ebYtltzMmXxHPVWBnRTqh'],['Verónica, con rusowsky','Tristán, Ahora Con Reloj','3ppKzJJeiveJtB03kuk43D']]],
+['mori','Letras en inglés que conectan perfectamente con el imaginario nacional e internacional.',[['I Feel Good, con AMORE','El Niño Bola','51OYS5KhxC1JEBcC85JIWE']]],
+['Amaral','Guitarras con raíz folk y grandes estribillos: canciones que canta un teatro entero.',[['Montaña Rusa','Hacia Lo Salvaje','6myFMry1zRwgByBJSuPZC0'],['Hacia Lo Salvaje','Hacia Lo Salvaje','3mB5xY8rBMwQS4I4KdujTx']]],
+['Daniel Caesar','Voz cercana y coros con alma, con guitarra y herencia góspel.',[['Call On Me','Son Of Spergy','7ctROU9Cit8yXawvYQgkIh'],['Who Knows','Son Of Spergy','6DH13QYXK7lKkYHSU88N48']]],
+['America','La base folk y country: guitarras acústicas y voces empastadas.',[['A Horse with No Name','America','54eZmuggBFJbV7k248bTTt'],['Rainy Day','America','0cKZ9eiqnYE6G8Wp2dX6lO']]],
+['Rolling Stones','El rock y la psicodelia. Y grabar en casa: buena parte de «Exile on Main St.» se hizo en 1971 en el sótano de Villa Nellcôte, la casa que Keith Richards tenía alquilada en Villefranche-sur-Mer, en la Costa Azul.',[['Paint It, Black','Aftermath','63T7DJ1AFDD6Bn8VzG6JE8'],['Wild Horses','Sticky Fingers','52dm9op3rbfAkc1LGXgipW']]]];
+const PE=['Por hacer','En marcha','Listo'],PC=['e0','e1','e3'],T=['Pendiente','En marcha','Bloqueado','Hecho'],S=['Maqueta','Elegida','Grabada','Mezclada','Masterizada'],E=['Por buscar','En conversación','Por confirmar','En el equipo'],EC=['e2','e1','e0','e3'];
+const AREAS=['Disco','Clips en México','Comunicación','Lanzamiento','Identidad'];
+
+/* ---- viaje ---- */
+const track=$('#track'),scenes=$$('.scene'),N=scenes.length;
+const cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),bgs=$$('.bg');
+$('#dots').innerHTML=scenes.map((s,i)=>`<button data-i="${i}" aria-label="Escena ${i+1} de ${N}: ${esc(s.querySelector('h1,h2').textContent)}"><i></i></button>`).join('');
+let cur=-1,tick=0;
+const paint=()=>{tick=0;const w=track.clientWidth||1,p=cl(track.scrollLeft/w,0,N-1);
+ bgs.forEach((b,i)=>{const d=i-p;if(Math.abs(d)<1.6&&b.dataset.src){b.style.backgroundImage=`url(${b.dataset.src})`;delete b.dataset.src}b.style.opacity=d<=0?(d>-1?1:0):cl(1-d);b.style.transform=calm.matches?'':`scale(${1.07-.07*cl(1-Math.abs(d))})`});
+ const n=Math.round(p);if(n!==cur){cur=n;$$('#dots button').forEach((b,k)=>b.setAttribute('aria-current',k===n));$('#prev').disabled=!n;$('#next').disabled=n===N-1;$('#skip').hidden=n===N-1;if(n>1)armar();if(n===N-1)store.set('lr3-visto','1')}};
+const ask=()=>{if(!tick)tick=requestAnimationFrame(paint)};
+track.addEventListener('scroll',ask,{passive:true});const rz=new ResizeObserver(()=>{track.scrollTo({left:Math.max(0,cur)*track.clientWidth,behavior:'instant'});ask()});rz.observe(track);
+const go=i=>track.scrollTo({left:cl(i,0,N-1)*track.clientWidth,behavior:calm.matches?'auto':'smooth'});
+$('#prev').onclick=()=>go(cur-1);$('#next').onclick=$('#enter').onclick=()=>go(cur+1);$('#dots').onclick=e=>{const b=e.target.closest('button');if(b)go(+b.dataset.i)};
+let wheelAt=0;track.addEventListener('wheel',e=>{if(Math.abs(e.deltaY)<=Math.abs(e.deltaX))return;e.preventDefault();const n=performance.now();if(n-wheelAt<750||Math.abs(e.deltaY)<8)return;wheelAt=n;go(cur+(e.deltaY>0?1:-1))},{passive:false});
+addEventListener('keydown',e=>{if($('#viaje').hidden||document.querySelector('dialog[open]'))return;const d={ArrowRight:1,PageDown:1,ArrowLeft:-1,PageUp:-1}[e.key];if(d){e.preventDefault();go(cur+d)}});
+$('#recs').innerHTML=REFS.map((r,i)=>`<button data-i="${i}" aria-pressed="false">${esc(r[0])}</button>`).join('');
+const links=r=>r[2].map(t=>`<iframe src="https://open.spotify.com/embed/track/${t[2]}?theme=0" title="${esc(t[0])}, en Spotify" height="80" allow="autoplay; encrypted-media; clipboard-write; fullscreen"></iframe>`).join('');let recI=0,listo=false;const armar=()=>{if(!listo){listo=true;rec(recI)}},parar=()=>{listo=false;$('#rec').innerHTML=''};
+const rec=i=>{recI=i;$$('#recs button').forEach((b,k)=>b.setAttribute('aria-pressed',k===i));$('#rec').innerHTML=`<p>${esc(REFS[i][1])}</p>${listo?links(REFS[i]):''}`};rec(0);
+$('#recs').onclick=e=>{const b=e.target.closest('button');if(b)rec(+b.dataset.i)};
+$('#dr').innerHTML=REFS.map(r=>`<dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd>`).join('');
+
+/* ---- vistas ---- */
+const SEC=['pendientes','comunicacion','ruta','canciones','equipo'];
+const show=(v,sec)=>{const trip=v==='viaje';$('#viaje').hidden=!trip;$('#tablero').hidden=trip;if(!trip)parar();if(trip){if(cur>1)armar();else rec(recI);scrollTo(0,0);ask()}else if(sec)$('#'+sec).scrollIntoView();else scrollTo(0,0)};
+const route=()=>{const h=location.hash.slice(1);if(SEC.includes(h))show('tablero',h);else if(h==='tablero')show('tablero');else if(h==='viaje')show('viaje');else show(store.get('lr3-visto')?'tablero':'viaje')};
+const nav=h=>{if(location.hash==='#'+h)route();else location.hash=h};
+addEventListener('hashchange',route);
+$('#skip').onclick=$('#end').onclick=()=>{store.set('lr3-visto','1');nav('tablero')};
+$('#back').onclick=$('#back2').onclick=()=>{cur=0;nav('viaje');track.scrollTo({left:0,behavior:'instant'})};
+$('#idea').onclick=()=>$('#dc').showModal();
+$$('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d||e.target.closest('[data-x]'))d.close()}));
+
+/* ---- datos ---- */
+const D={tareas:[],canciones:[],equipo:[],enlaces:[],planes:[]},got={};let db=null,write=true;
+const pad=n=>String(n).padStart(2,'0'),now=()=>{const d=new Date();return `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`};
+const isD=f=>/^\d{4}-\d\d-\d\d$/.test(f||''),dt=f=>new Date(+f.slice(0,4),f.slice(5,7)-1,+f.slice(8)),M=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'],W=['dom','lun','mar','mié','jue','vie','sáb'];
+const short=f=>isD(f)?`${+f.slice(8)} ${M[f.slice(5,7)-1].slice(0,3)}`:'Sin fecha';
+const open=t=>t.estado!=='Hecho',byD=(a,b)=>(a.fecha||'9')<(b.fecha||'9')?-1:(a.fecha||'9')>(b.fecha||'9')?1:(a.titulo||'').localeCompare(b.titulo||'');
+const say=m=>{$('#msg').textContent=m||'';$('#msg').hidden=!m};
+let toT=0,undoF=null;const toast=(m,u)=>{$('#toast span').textContent=m;undoF=u||null;$('#undo').hidden=!u;$('#toast').hidden=false;clearTimeout(toT);toT=setTimeout(()=>$('#toast').hidden=true,7000)};
+$('#undo').onclick=()=>{const u=undoF;$('#toast').hidden=true;if(u)u()};
+const body=o=>{const {id,...r}=o;return r};
+const run=async(f,ok,undo)=>{if(!db){toast('No hay conexión. Recarga la página para guardar cambios.');return false}try{await f();toast(ok,undo);return true}catch(e){if(e&&e.code==='invalid_argument'){write=false;gate();toast('Puedes verlo todo, pero no tienes permiso para cambiarlo. Pídeselo a Leo.')}else toast('No se ha guardado. Prueba otra vez en un momento.');draw();return false}};
+const put=(k,id,d,m,u)=>run(()=>db.doc(k+'/'+id).set(d),m,u);
+const gate=()=>{document.body.classList.toggle('ro',!write);$$('.it select').forEach(s=>s.disabled=!write)};
+const ED='<svg viewBox="0 0 20 20"><path d="M3 17l1-5L14 2l4 4L8 16Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';
+const ed=(k,o)=>`<button class="ed" id="ed-${k}-${esc(o.id)}" data-k="${k}" data-id="${esc(o.id)}" aria-label="Editar ${esc(o.titulo||o.area)}">${ED}</button>`;
+const who=q=>String(q||'').split(/\s+y\s+|,\s*/).map(s=>s.trim()).filter(Boolean);
+const fill=(el,first,list)=>{const v=el.value;el.innerHTML=`<option value="">${first}</option>`+list.map(x=>`<option>${esc(x)}</option>`).join('');el.value=list.includes(v)?v:''};
+const draw=()=>{
+ const ts=[...D.tareas].sort(byD),td=now();
+ if(got.tareas){
+  fill($('#fa'),'Todas las áreas',[...new Set([...AREAS.filter(a=>ts.some(t=>t.area===a)),...ts.map(t=>t.area).filter(Boolean)])]);
+  fill($('#fq'),'Todo el equipo',[...new Set(ts.flatMap(t=>who(t.quien)))].sort());
+  const a=$('#fa').value,q=$('#fq').value,s=$('#fs').value.trim().toLowerCase(),h=$('#fh').checked;
+  const v=ts.filter(t=>(h||open(t))&&(!a||t.area===a)&&(!q||who(t.quien).includes(q))&&(!s||[t.titulo,t.nota,t.quien,t.area].join(' ').toLowerCase().includes(s)));
+  const dn=ts.filter(t=>!open(t)).length,lt=ts.filter(t=>open(t)&&isD(t.fecha)&&t.fecha<td).length;
+  $('#sum').textContent=ts.length?`${dn} de ${ts.length} hechos${lt?`, ${lt} con la fecha pasada`:''}.`:'Todavía no hay pendientes.';
+  let m='';$('#tl').innerHTML=v.map(t=>{const g=isD(t.fecha)?`${M[t.fecha.slice(5,7)-1]} de ${t.fecha.slice(0,4)}`:'Por decidir, sin fecha',hd=g!==m?`<h3 class="mon">${g[0].toUpperCase()+g.slice(1)}</h3>`:'';m=g;const n=Math.max(0,T.indexOf(t.estado));
+   return hd+`<div class="it ${open(t)?isD(t.fecha)&&t.fecha<td?'late':'':'ok'}"><time>${isD(t.fecha)?`${+t.fecha.slice(8)}<small>${W[dt(t.fecha).getDay()]}</small>`:''}</time><div><b>${esc(t.titulo)}</b><span>${[t.quien,t.area,t.nota].filter(Boolean).map(esc).join(' · ')}</span></div><select id="st-${esc(t.id)}" class="e${n}" data-id="${esc(t.id)}" aria-label="Estado de ${esc(t.titulo)}">${T.map((x,i)=>`<option${i===n?' selected':''}>${x}</option>`).join('')}</select>${ed('tareas',t)}</div>`}).join('')||`<p class="msg">${ts.length?'Nada con esos filtros.':'Añade el primero con el botón de arriba.'}</p>`;
+  $('#nowl').innerHTML=ts.filter(t=>open(t)&&isD(t.fecha)).slice(0,4).map(t=>`<li><span class="big">${short(t.fecha)}</span><div><b>${esc(t.titulo)}</b>${esc(t.quien)}</div></li>`).join('')||'<li style="display:block">No queda nada con fecha. A disfrutar.</li>';
+  $('#way').innerHTML=[...ts.filter(t=>t.hito&&isD(t.fecha)),{titulo:'Anuncio del Metropólitan en el Vive Latino',fecha:'2027-03-14',ev:1},{titulo:'Presentación en el Teatro Metropólitan',fecha:'2027-12-11',ev:1}].sort(byD).map(t=>`<li class="${t.ev?'ev':open(t)?'':'dn'}"><span class="big">${short(t.fecha)}</span>${esc(t.titulo)}</li>`).join('');
+ }
+ if(got.canciones){const ss=[...D.canciones].sort((a,b)=>(a.orden??99)-(b.orden??99));
+  $('#sl').innerHTML=ss.map(s=>{const n=Math.max(0,S.indexOf(s.estado));return `<div class="s"><div><h3>${esc(s.titulo)} ${s.single?'<span class="tag">Single</span>':''}</h3><div class="lv" aria-hidden="true">${S.map((_,i)=>`<i class="${i<=n?'on':''}"></i>`).join('')}</div><span class="sub">${esc(S[n])}${s.nota?' · '+esc(s.nota):''}</span></div>${ed('canciones',s)}</div>`}).join('')||'<p class="msg">Todavía no hay canciones.</p>';
+  if(ss.length)$('#tsongs').innerHTML=ss.map(s=>`<li>${esc(s.titulo)}</li>`).join('')}
+ {const u=D.enlaces.find(x=>x.id==='maquetas')?.url,ok=/^https:\/\//.test(u||'');$('#drive').hidden=!ok;$('#drb').textContent=ok?'Cambiar enlace':'Añadir enlace de Drive';if(ok){$('#drive').href=u;const p=$('#tdrive');p.innerHTML='<a target="_blank" rel="noopener" style="color:inherit;font-weight:600">Escuchar las maquetas en Drive</a>';p.firstChild.href=u}else $('#tdrive').textContent='Enlace a Drive, pendiente de añadir.'}
+ if(got.planes){const ps=[...D.planes].sort((a,b)=>(a.orden??99)-(b.orden??99)),c=(p,t)=>{const n=Math.max(0,PE.indexOf(p.estado));return `<div class="${t?'tr':'p'}"><h3>${esc(p.titulo)}</h3><p${t?' style="color:inherit"':''}>${esc(p.nota||'Por definir.')}${p.quien?`<br><b>${esc(p.quien)}</b>`:''}</p><span class="pill ${PC[n]}">${PE[n]}</span>${ed('planes',p)}</div>`};
+  $('#pl').innerHTML=`<div class="pl">${ps.filter(p=>!p.transversal).map(p=>c(p)).join('')}</div>${ps.filter(p=>p.transversal).map(p=>c(p,1)).join('')}`||''}
+ if(got.equipo)$('#el').innerHTML=[...D.equipo].sort((a,b)=>E.indexOf(a.estado)-E.indexOf(b.estado)||(a.fecha||'9').localeCompare(b.fecha||'9')).map(e=>{const n=Math.max(0,E.indexOf(e.estado));return `<div class="it"><b>${esc(e.area)}</b><div>${esc(e.quien||'Por definir')}${isD(e.fecha)&&n<3?`<br><span>Cerrar antes del ${short(e.fecha)}</span>`:''}</div><div><span class="pill ${EC[n]}">${E[n]}</span></div>${ed('equipo',e)}</div>`}).join('');
+ gate()};
+const soft=()=>{const a=document.activeElement,id=a&&a.closest('#tl,#sl,#el,#pl')?a.id:'';draw();if(id)document.getElementById(id)?.focus({preventScroll:true})};
+let busy=false,late=false;const upd=()=>{if(busy)late=true;else soft()};
+$('#tl').addEventListener('focusin',e=>{if(e.target.matches('select'))busy=true});$('#tl').addEventListener('focusout',()=>{busy=false;if(late){late=false;setTimeout(draw)}});
+$('#tl').addEventListener('change',e=>{const s=e.target.closest('select');if(!s)return;const o=D.tareas.find(t=>t.id===s.dataset.id);if(!o)return;const v=s.value,old=body(o);busy=false;s.blur();put('tareas',o.id,{...old,estado:v},v==='Hecho'?'Hecho. Uno menos.':`Ahora está: ${v.toLowerCase()}.`,()=>put('tareas',o.id,old,'Deshecho.'))});
+for(const i of ['fa','fq','fs','fh'])$('#'+i).addEventListener('input',draw);
+
+/* ---- editar ---- */
+const F={tareas:['pendiente',[['titulo','Qué hay que hacer','text'],['fecha','Fecha límite','date'],['estado','Estado',T],['quien','Quién','text'],['area','Área',AREAS],['nota','Nota','area'],['hito','Es una parada de la ruta','ck']]],
+canciones:['canción',[['titulo','Título provisional','text'],['estado','Estado',S],['single','Es single','ck'],['nota','Nota','area']]],
+enlaces:['enlace de las maquetas',[['url','Enlace de Drive','url']]],
+planes:['plan',[['titulo','Territorio o plan','text'],['estado','Estado',PE],['nota','De dónde partimos y qué buscamos','area'],['quien','Quién','text'],['transversal','Es transversal a todos los territorios','ck']]],
+equipo:['puesto',[['area','Ámbito','text'],['quien','Persona','text'],['estado','Estado',E],['fecha','Cerrar antes del','date']]]};
+let at=null;
+const edit=(k,id)=>{const o=D[k].find(x=>x.id===id),[nm,fs]=F[k];at={k,id,o};$('#deh').textContent=(o?'Editar ':'Añadir ')+nm;
+ $('#ff').innerHTML=fs.map(([n,l,t])=>{const v=o?o[n]:Array.isArray(t)?t[0]:'';if(t==='ck')return `<label class="ck"><input type="checkbox" id="f-${n}"${v?' checked':''}> ${l}</label>`;
+  const c=Array.isArray(t)?`<select id="f-${n}">${[...new Set([...t,v].filter(Boolean))].map(x=>`<option${x===v?' selected':''}>${esc(x)}</option>`).join('')}</select>`:t==='area'?`<textarea id="f-${n}" rows="3">${esc(v)}</textarea>`:`<input id="f-${n}" type="${t}" value="${esc(v)}"${n===fs[0][0]?' required':''}>`;return `<label>${l}${c}</label>`}).join('');
+ $('#del').style.visibility=o&&k!=='enlaces'?'visible':'hidden';$('#de').showModal()};
+$('#tablero').addEventListener('click',e=>{const b=e.target.closest('.ed,.add');if(b)edit(b.dataset.k,b.dataset.id)});
+$('#ef').onsubmit=async e=>{e.preventDefault();const {k,id,o}=at,d=o?body(o):{};for(const [n,,t] of F[k][1]){const f=$('#f-'+n);d[n]=t==='ck'?f.checked:f.value.trim()}
+ if((k==='canciones'||k==='planes')&&!o)d.orden=Math.max(0,...D[k].map(s=>s.orden||0))+1;const nid=id||Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+ $('#save').disabled=true;const ok=await put(k,nid,d,o?'Guardado.':'Añadido.',o?()=>put(k,nid,body(o),'Deshecho.'):()=>run(()=>db.doc(k+'/'+nid).delete(),'Deshecho.'));$('#save').disabled=false;if(ok)$('#de').close()};
+$('#del').onclick=async()=>{const {k,id,o}=at;$('#de').close();await run(()=>db.doc(k+'/'+id).delete(),'Eliminado.',()=>put(k,id,body(o),'Recuperado.'))};
+
+route();paint();
+(async()=>{const off='No se han podido cargar los datos. Recarga la página.';
+ const none=()=>{say(off);$('#nowl').innerHTML='<li style="display:block">Sin conexión con los datos.</li>'};
+ if(!window.claude?.use){none();return}
+ const slow=setTimeout(()=>say('Los datos están tardando en llegar. Seguimos intentándolo.'),10000);
+ db=await claude.use('db');if(!db){clearTimeout(slow);none();return}
+ for(const k of Object.keys(D))db.collection(k).onSnapshot(s=>{if(s.metadata.fromCache&&s.empty)return;D[k]=s.docs.map(d=>({...d.data(),id:d.id}));got[k]=1;if(!s.metadata.fromCache){clearTimeout(slow);say('')}upd()},()=>{clearTimeout(slow);say('Se ha perdido la conexión con los datos. Cierra y vuelve a abrir la página.')});
+ const u=await claude.use('user');if(u&&u.can){try{if(await u.can('data.write')===false){write=false;gate()}}catch{}}
+})();
+}
+</script></body></html>
